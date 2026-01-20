@@ -5,6 +5,7 @@ import java.util.List;
 
 public class Property {
     private int id;
+    private int UserId;
     private String title;
     private String location;
     private String price;
@@ -221,5 +222,14 @@ public class Property {
                 ", offerType='" + offerType + '\'' +
                 ", images=" + (imagePaths != null ? imagePaths.size() : 0) +
                 '}';
+    }
+
+
+    public int getUserId() {
+        return UserId;
+    }
+
+    public void setUserId(int userId) {
+        UserId = userId;
     }
 }

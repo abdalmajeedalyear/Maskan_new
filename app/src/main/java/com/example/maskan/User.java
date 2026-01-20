@@ -7,6 +7,7 @@ public class User {
     private String phone;
     private String profileImage;
     private String createdAt;
+    private String status;
 
     // Constructors
     public User() {}
@@ -37,6 +38,15 @@ public class User {
 
     public String getCreatedAt() { return createdAt; }
     public void setCreatedAt(String createdAt) { this.createdAt = createdAt; }
+
+    // أضف هذه التوابع:
+    public String getStatus() {
+        return status;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
+    }
 
     @Override
     public String toString() {

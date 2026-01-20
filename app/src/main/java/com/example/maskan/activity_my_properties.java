@@ -75,7 +75,7 @@ public class activity_my_properties extends AppCompatActivity {
     }
 
     private void setupRecyclerView() {
-            propertyAdapter = new PropertyAdapter(allProperties);
+        propertyAdapter = new PropertyAdapter(allProperties);
         rvMyProperties.setLayoutManager(new LinearLayoutManager(this));
         rvMyProperties.setAdapter(propertyAdapter);
 

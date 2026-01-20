@@ -67,7 +67,7 @@ public class MainActivity extends AppCompatActivity {
         setupBottomNavigation();
     }
 
-//___________________________________________الرسائل__________________________________________
+    //___________________________________________الرسائل__________________________________________
     private void testMessageHelper() {
         // 1. تأكد أن MessageHelper مُهيأ
         if (!isMessageHelperInitialized()) {
@@ -223,7 +223,7 @@ public class MainActivity extends AppCompatActivity {
 
         // العقارات المميزة (آخر 3 عقارات مضافة)
         List<Property> featuredProperties = getFeaturedPropertiesFromDB();
-            PropertyAdapter featuredAdapter = new PropertyAdapter(featuredProperties);
+        PropertyAdapter featuredAdapter = new PropertyAdapter(featuredProperties);
         rvFeatured.setLayoutManager(new LinearLayoutManager(this, LinearLayoutManager.HORIZONTAL, false));
         rvFeatured.setAdapter(featuredAdapter);
 
@@ -722,9 +722,5 @@ public class MainActivity extends AppCompatActivity {
         Intent intent = new Intent(MainActivity.this, FavoritesActivity.class);
         startActivity(intent);
     }
-
-
-
-
 
 }

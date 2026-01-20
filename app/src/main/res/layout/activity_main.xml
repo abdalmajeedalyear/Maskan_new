@@ -208,6 +208,13 @@
 
                 </LinearLayout>
 
+                <Button
+                    android:id="@+id/btnTest"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="اختبار الرسائل"
+                    android:layout_gravity="center"/>
+
                 <!-- قسم العقارات المميزة -->
                 <TextView
                     android:layout_width="match_parent"
